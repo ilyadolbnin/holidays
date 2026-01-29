@@ -1,0 +1,97 @@
+body {
+	background-image: url('fon.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+body {
+  font-family: "Open Sans", Comic Sans MS, sans-serif;
+}
+
+p {
+	max-width: 95ch; 
+	border: 5px solid #5C4033;
+	background-color: #f8f4e6;
+	display: block;
+	margin: auto;
+	font-size: 20;
+	color: #5c4033;
+}
+
+h1 {
+	max-width: 20ch; 
+	border: 5px solid #5C4033;
+	background-color: #f8f4e6;
+	display: block;
+	margin: auto;
+	color: #5c4033;
+}
+
+.pos1 {
+    background: -moz-linear-gradient(#00BBD6, #EBFFFF);
+    background: -webkit-gradient(linear, 0 0, 0 100%, from(#ADFF2F), to(#00FA9A));
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00BBD6', endColorstr='#EBFFFF');
+    padding: 30px 80px;
+    color: #333;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    border: 1px solid #666;
+	position: absolute;
+    top: 250px;  /* отступ сверху */
+    left: 190px; /* отступ слева */
+	font-size: 30;
+}
+
+.pos1:hover {
+    background: linear-gradient(to bottom, #2E8B57, #006400);
+    color: #FFFFF0;
+}
+
+.pos2 {
+    background: -moz-linear-gradient(#00BBD6, #EBFFFF);
+    background: -webkit-gradient(linear, 0 0, 0 100%, from(#ADFF2F), to(#00FA9A));
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00BBD6', endColorstr='#EBFFFF');
+    padding: 30px 80px;
+    color: #333;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    border: 1px solid #666;
+	position: absolute;
+    top: 250px;  /* отступ сверху */
+    left: 595px; /* отступ слева */
+	font-size: 30;
+}
+
+.pos2:hover {
+    background: linear-gradient(to bottom, #2E8B57, #006400);
+    color: #FFFFF0;
+}
+
+.pos3 {
+    background: -moz-linear-gradient(#00BBD6, #EBFFFF);
+    background: -webkit-gradient(linear, 0 0, 0 100%, from(#ADFF2F), to(#00FA9A));
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#00BBD6', endColorstr='#EBFFFF');
+    padding: 30px 80px;
+    color: #333;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    border: 1px solid #666;
+	position: absolute;
+    top: 250px;  /* отступ сверху */
+    right: 190px; /* отступ слева */
+	font-size: 30;
+}
+
+.pos3:hover {
+    background: linear-gradient(to bottom, #2E8B57, #006400);
+    color: #FFFFF0;
+}
+
+.pos4 {
+    top: 500px;  /* отступ сверху */
+    right: 1000px; /* отступ слева */
+}
+	
